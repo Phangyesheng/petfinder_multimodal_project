@@ -1,0 +1,11 @@
+# Ignore dataset artifacts but keep directory scaffolding
+data/raw/
+data/processed/
+data/splits/
+outputs/
+
+# Allow placeholder files in ignored directories
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+!outputs/.gitkeep

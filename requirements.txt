@@ -1,0 +1,1 @@
+# Dependency management is handled by uv via pyproject.toml.
